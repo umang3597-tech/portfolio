@@ -40,7 +40,7 @@
         </div>
         <div class="profile-links">
           <a href="https://www.linkedin.com/in/umang-shandilya-0685b3169" target="_blank" rel="noopener">LinkedIn <span>↗</span></a>
-          <a href="https://github.com" target="_blank" rel="noopener">GitHub <span>↗</span></a>
+          <a href="https://github.com/umang3597-tech" target="_blank" rel="noopener">GitHub <span>↗</span></a>
         </div>
       </div>
       <div class="hero-visual">
@@ -136,24 +136,8 @@
         <div><p class="section-kicker">Learning</p><h2>IBM <em>Certifications</em></h2></div>
         <a class="count-badge" href="assets/combined-11-course-ibm-presentation.pptx" download>11 completed · Download PPT</a>
       </div>
-      <div class="cert-grid" id="cert-grid">
-        <article class="cert-card verified">
-          <div class="cert-meta"><span>01</span><span>IBM</span></div>
-          <h3>AI Fundamentals: Foundations for Understanding AI</h3>
-          <p>IBM SkillsBuild · Course 01</p>
-          <div class="cert-actions"><span>Certificate pending</span><a href="assets/combined-11-course-ibm-presentation.pptx" download>Presentation PPT</a><span>Recording pending</span></div>
-        </article>
-        <article class="cert-card verified">
-          <div class="cert-meta"><span>02</span><span>IBM</span></div>
-          <h3>AI Fundamentals: Language and Vision in AI</h3>
-          <p>IBM SkillsBuild · Course 02</p>
-          <div class="cert-actions"><span>Certificate pending</span><a href="assets/combined-11-course-ibm-presentation.pptx" download>Presentation PPT</a><span>Recording pending</span></div>
-        </article>
-        <template id="cert-placeholder-template">
-          <article class="cert-card placeholder"><div class="cert-meta"><span></span><span>IBM</span></div><h3>Certification course</h3><p>Source files pending</p><div class="cert-actions"><span>Certificate</span><span>Presentation</span><span>Recording</span></div></article>
-        </template>
-      </div>
-      <p class="asset-note">The combined 11-course presentation is available. Individual certificate files and screen recordings can be added to complete all three items for every course.</p>
+      <div class="cert-grid" id="cert-grid"></div>
+      <p class="asset-note">Credentials are verified on Credly. The combined 11-course presentation is also available.</p>
     </section>
 
     <section id="tasks" class="tasks section-pad">
@@ -184,7 +168,7 @@
           <a href="mailto:umang.3597@gmail.com"><span>Email</span>umang.3597@gmail.com</a>
           <div><span>Location</span>Riga, Latvia</div>
           <a href="https://www.linkedin.com/in/umang-shandilya-0685b3169" target="_blank" rel="noopener"><span>LinkedIn</span>umang-shandilya-0685b3169</a>
-          <a href="https://github.com" target="_blank" rel="noopener"><span>GitHub</span>github.com</a>
+          <a href="https://github.com/umang3597-tech" target="_blank" rel="noopener"><span>GitHub</span>github.com/umang3597-tech</a>
         </div>
       </div>
       <form class="contact-form" id="contact-form">
@@ -200,10 +184,13 @@
 
   <dialog id="intro-dialog" class="intro-dialog">
     <button class="dialog-close" type="button" aria-label="Close introduction">×</button>
-    <div class="intro-placeholder">
-      <div class="intro-orbit"><span>US</span></div>
-      <p>Introduction video or animation</p>
-      <small>Add <strong>assets/intro.mp4</strong> or replace this panel with your embedded video.</small>
+    <div class="intro-player">
+      <p>Introduction</p>
+      <audio id="intro-audio" controls preload="metadata">
+        <source src="assets/portfolio%20audio.mp3" type="audio/mpeg">
+        Your browser does not support audio playback.
+      </audio>
+      <small id="intro-audio-status" aria-live="polite">Audio introduction by Umang Shandilya</small>
     </div>
   </dialog>
 
