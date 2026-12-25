@@ -42,16 +42,25 @@ const certifications = [
   ['Retrieval-Augmented Generation for Enhanced AI Outputs', 'https://www.credly.com/earner/earned/share/e32b4ca4-d053-441c-a1d4-ea8497888752']
 ];
 
+
+const nonNarratedPresentations = new Set([
+  'AI Fundamentals: Language and Vision in AI',
+  'Retrieval-Augmented Generation for Enhanced AI Outputs'
+]);
+
 certifications.forEach(([name, credentialUrl], index) => {
   const article = document.createElement('article');
   article.className = 'cert-card verified';
 
   const meta = document.createElement('div');
   meta.className = 'cert-meta';
+
   const number = document.createElement('span');
   number.textContent = String(index + 1).padStart(2, '0');
+
   const issuerLabel = document.createElement('span');
   issuerLabel.textContent = 'IBM';
+
   meta.append(number, issuerLabel);
 
   const heading = document.createElement('h3');
@@ -60,6 +69,12 @@ certifications.forEach(([name, credentialUrl], index) => {
   const issuer = document.createElement('p');
   issuer.textContent = 'IBM SkillsBuild';
 
+  const narration = document.createElement('p');
+  narration.className = 'cert-narration';
+  narration.textContent = nonNarratedPresentations.has(name)
+    ? 'Presentation · No narration'
+    : 'Presentation · Narrated';
+
   const actions = document.createElement('div');
   actions.className = 'cert-actions';
 
@@ -67,7 +82,7 @@ certifications.forEach(([name, credentialUrl], index) => {
   credentialLink.href = credentialUrl;
   credentialLink.target = '_blank';
   credentialLink.rel = 'noopener noreferrer';
-  credentialLink.textContent = 'View credential';
+  credentialLink.textContent = 'Verify on Credly';
 
   const presentationLink = document.createElement('a');
   presentationLink.href = 'assets/combined-11-course-ibm-presentation.pptx';
@@ -75,7 +90,8 @@ certifications.forEach(([name, credentialUrl], index) => {
   presentationLink.textContent = 'Presentation PPT';
 
   actions.append(credentialLink, presentationLink);
-  article.append(meta, heading, issuer, actions);
+  article.append(meta, heading, issuer, narration, actions);
+
   certGrid.appendChild(article);
 });
 
