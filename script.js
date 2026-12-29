@@ -28,18 +28,19 @@ const observer = new IntersectionObserver((entries) => {
 sections.forEach((section) => observer.observe(section));
 
 const certGrid = document.querySelector('#cert-grid');
+
 const certifications = [
-  ['AI Fundamentals: Foundations for Understanding AI', 'https://www.credly.com/earner/earned/share/cf46a668-0ae7-430e-ab1a-fcd9ce522008'],
-  ['AI-Enabled Applications for Customer Service', 'https://www.credly.com/earner/earned/share/fda30bd7-040b-4a1d-b6ae-d72fd4984827'],
-  ['AI Fundamentals: Language and Vision in AI', 'https://www.credly.com/earner/earned/share/2ec5b288-f13b-4f34-8947-9f30362ea282'],
-  ['AI Literacy', 'https://www.credly.com/earner/earned/share/af1f12e3-5e07-40b3-bf76-7a3e4dd64cad'],
-  ['Artificial Intelligence Fundamentals', 'https://www.credly.com/earner/earned/share/25aafb94-1bed-4b9c-9c51-8404d1d01491'],
-  ['Craft Precise Prompts for AI Models', 'https://www.credly.com/earner/earned/share/af928ea7-63f6-49d9-9c6d-8a3460d97943'],
-  ['Explore Emerging Tech', 'https://www.credly.com/earner/earned/share/fad24404-4a3d-4018-8133-fe871f5b8263'],
-  ['Generative AI Essentials: Using LLMs to Work with Data', 'https://www.credly.com/earner/earned/share/e576e450-9a6d-4bbb-85f3-fa14cd5eee31'],
-  ['Getting Started with Generative AI', 'https://www.credly.com/earner/earned/share/1b2a408a-e1a8-4f69-b772-06a0ed073726'],
-  ['Make Agentic AI Work for You', 'https://www.credly.com/earner/earned/share/0501a534-863a-46a9-8aa9-853ac5580726'],
-  ['Retrieval-Augmented Generation for Enhanced AI Outputs', 'https://www.credly.com/earner/earned/share/e32b4ca4-d053-441c-a1d4-ea8497888752']
+  ['Retrieval-Augmented Generation for Enhanced AI Outputs', 'https://www.credly.com/badges/e32b4ca4-d053-441c-a1d4-ea8497888752/print'],
+  ['Make Agentic AI Work for You', 'https://www.credly.com/badges/0501a534-863a-46a9-8aa9-853ac5580726/print'],
+  ['Getting Started with Generative AI', 'https://www.credly.com/badges/1b2a408a-e1a8-4f69-b772-06a0ed073726/print'],
+  ['Generative AI Essentials: Using LLMs to Work with Data', 'https://www.credly.com/badges/e576e450-9a6d-4bbb-85f3-fa14cd5eee31/print'],
+  ['Explore Emerging Tech', 'https://www.credly.com/badges/fad24404-4a3d-4018-8133-fe871f5b8263/print'],
+  ['Craft Precise Prompts for AI Models', 'https://www.credly.com/badges/af928ea7-63f6-49d9-9c6d-8a3460d97943/print'],
+  ['Artificial Intelligence Fundamentals', 'https://www.credly.com/badges/25aafb94-1bed-4b9c-9c51-8404d1d01491'],
+  ['AI Literacy', 'https://www.credly.com/badges/af1f12e3-5e07-40b3-bf76-7a3e4dd64cad/print'],
+  ['AI Fundamentals: Language and Vision in AI', 'https://www.credly.com/badges/2ec5b288-f13b-4f34-8947-9f30362ea282/print'],
+  ['AI-Enabled Applications for Customer Service', 'https://www.credly.com/badges/fda30bd7-040b-4a1d-b6ae-d72fd4984827/print'],
+  ['AI Fundamentals: Foundations for Understanding AI', 'https://www.credly.com/badges/cf46a668-0ae7-430e-ab1a-fcd9ce522008/print']
 ];
 
 
