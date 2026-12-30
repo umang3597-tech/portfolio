@@ -151,12 +151,8 @@ certifications.forEach(({ name, credentialUrl, resourceUrl, resourceLabel, narra
   presentationLink.rel = 'noopener noreferrer';
   presentationLink.textContent = resourceLabel;
 
-  const pptLink = document.createElement('a');
-  pptLink.href = 'assets/combined-11-course-ibm-presentation.pptx';
-  pptLink.download = '';
-  pptLink.textContent = 'Presentation PPT';
 
-  actions.append(credentialLink, presentationLink, pptLink);
+  actions.append(credentialLink, presentationLink);
   article.append(meta, heading, issuer, narration, actions);
 
   certGrid.appendChild(article);
